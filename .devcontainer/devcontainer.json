@@ -1,5 +1,5 @@
 {
-  "image": "javawolfpack/inginious-c-gcc11:latest",
+  "image": "javawolfpack/inginious-gcc14:latest",
   "features": {
   }
 }
